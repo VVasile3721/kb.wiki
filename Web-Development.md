@@ -2,10 +2,12 @@
 ## MVC
 - Model - View - Controller
   - `/routes`
+
     ```javascript
     users/profile/:id = Users.getProfile(id)
     ```
   - `/controllers`
+
     ```javascript
     class Users{
         function getProfile(id){
@@ -14,6 +16,7 @@
     }
     ```
   - `/models`
+
     ```javascript
     class UserModel{
         function getProfile(id){
@@ -24,6 +27,7 @@
   - `/views`
     - `/users`
       - `/profile`
+
         ```html
         <h1>{{profile.name}}</h1>
         <ul>
